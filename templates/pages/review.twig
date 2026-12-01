@@ -10,7 +10,7 @@
     <div class="e-content">
         <p class="p-summary"> {% if is_final == false %}<b>So far:</b> {% endif %}In {{ year }} indiebookclub had <b>{{ number_new_entries }}</b> public posts and at least <b>{{ number_new_books }}</b> new books<sup>*</sup> added. <b>{{ number_logins }}</b> {{ word_domain }} signed in and <b>{{ number_new_users }}</b> of them were new to indiebookclub. </p>
 
-        {% if is_final == false %}<p> This page will update daily until {{ '2024-01-01'|date('F j, Y') }}. </p>{% endif %}
+        {% if is_final == false %}<p> This page will update daily until {{ dt_closes|date('F j, Y') }}. </p>{% endif %}
 
         <small>* <i>New</i> to indiebookclub as measured by unique ISBN in posts. Since the ISBN is optional when posting, the actual number of new books may be higher. </small>
     </div>
